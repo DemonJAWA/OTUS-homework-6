@@ -1,0 +1,12 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "homework6\\homework6.csproj",
+        "Action": "Start",
+        "DebugTarget": "homework6"
+      }
+    ]
+  }
+]
